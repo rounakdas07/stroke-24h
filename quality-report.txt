@@ -1,0 +1,28 @@
+Named admitting team columns pulled: 125
+Ranked rows kept: 79
+Removed or consolidated (first applicable reason):
+  Less than half assessed within 24 hours in one or both disciplines: 37
+  Fewer than 50 applicable in either discipline: 7
+  Suppressed or missing counts: 2
+
+
+Ranking: Use the lower of the two assessment counts so a large volume in one discipline cannot dominate. Break ties by team name.
+Method: The Sentinel Stroke National Audit Programme reports teams that routinely admit patients on the H. Team centred 72h sheet. Compare occupational therapy (OT, H10.25–27) and physiotherapy (H11.25–27) assessments within 24 hours of the audit clock starting. Require at least 50 applicable patients and half assessed in each discipline. These thresholds select larger, active early assessment services.
+Limits: Separate discipline totals can include the same people. The lower count is not the number seen by both teams. The data do not identify bed-bound patients, trial eligibility, available staff time or willingness to run a study.
+
+10 random ranked rows, without replacement. Python seed 161226.
+Rank | Sheet column | Stroke team | Lower count | OT within 24h | OT applicable | OT % | Physio within 24h | Physio applicable | Physio %
+29 | I | Princess Royal University Hospital HASU | 133 | 133 | 186 | 71.5 | 145 | 192 | 75.5
+79 | BI | St Mary's Hospital Newport | 32 | 33 | 59 | 55.9 | 32 | 59 | 54.2
+61 | BF | Queen Alexandra Hospital Portsmouth | 83 | 83 | 162 | 51.2 | 126 | 178 | 70.8
+6 | AX | Whiston Hospital HASU | 205 | 209 | 244 | 85.7 | 205 | 233 | 88.0
+36 | AY | Wirral Arrowe Park Hospital | 113 | 113 | 136 | 83.1 | 113 | 138 | 81.9
+60 | DC | Glan Clwyd District General Hospital | 83 | 83 | 119 | 69.7 | 103 | 122 | 84.4
+40 | BX | James Cook University Hospital | 107 | 107 | 159 | 67.3 | 107 | 163 | 65.6
+44 | AT | Southend Hospital | 102 | 102 | 180 | 56.7 | 124 | 185 | 67.0
+52 | DP | Royal Victoria Hospital Belfast | 93 | 93 | 131 | 71.0 | 100 | 138 | 72.5
+17 | CF | Royal Blackburn Hospital | 156 | 156 | 195 | 80.0 | 157 | 195 | 80.5
+
+Sources
+SSNAP · January to March 2026 https://new.strokeaudit.org/SSNAP0_Parent/file/51/JanMar2026-FullResultsPortfolio.xlsx
+Official file listing https://ckan.publishing.service.gov.uk/dataset/sentinel-stroke-national-audit-programme-clinical-results-25-26/resource/35029855-ba52-429c-bdaa-be678156d333
